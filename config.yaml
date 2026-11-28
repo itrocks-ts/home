@@ -1,5 +1,5 @@
 container:
-  file: /node_modules/@itrocks/home/cjs/container.html
+  file: ./cjs/container.html
 
 routes:
-  /: '@itrocks/home'
+  /: .
