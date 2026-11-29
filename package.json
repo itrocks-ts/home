@@ -6,6 +6,7 @@
 	"dependencies": {
 		"@itrocks/action": "latest",
 		"@itrocks/action-request": "latest",
+		"@itrocks/config": "latest",
 		"@itrocks/framework": "latest",
 		"@itrocks/menu": "latest",
 		"@itrocks/notifications": "latest",
@@ -71,5 +72,5 @@
 		"build:front": "tsc -p src/front/tsconfig.json",
 		"build:css": "sass --no-source-map src/right-pane.scss:right-pane.css"
 	},
-	"version": "0.10.1"
+	"version": "0.10.2"
 }

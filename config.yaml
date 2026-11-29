@@ -1,4 +1,6 @@
 container:
+  data:
+    showMenu: ./cjs/show-menu.js
   file: ./cjs/container.html
 
 routes:
